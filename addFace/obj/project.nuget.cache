@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "wzF8ftz5mGQMINUXfiBt6LfWpGtGfTtr0aGZt8Nx4dPLSPeGa3cimyViLGhg0jnOuxa4GfEDNR7H/5Cqxmn7Cg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\DH520\\Desktop\\addFace\\addFace.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\DH520\\.nuget\\packages\\awssdk.core\\3.7.304.26\\awssdk.core.3.7.304.26.nupkg.sha512",
+    "C:\\Users\\DH520\\.nuget\\packages\\awssdk.rekognition\\3.7.304.2\\awssdk.rekognition.3.7.304.2.nupkg.sha512"
+  ],
+  "logs": []
+}

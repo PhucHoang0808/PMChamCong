@@ -1,0 +1,59 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "addFace/1.0.0": {
+        "dependencies": {
+          "AWSSDK.Rekognition": "3.7.304.2"
+        },
+        "runtime": {
+          "addFace.dll": {}
+        }
+      },
+      "AWSSDK.Core/3.7.304.26": {
+        "runtime": {
+          "lib/netcoreapp3.1/AWSSDK.Core.dll": {
+            "assemblyVersion": "3.3.0.0",
+            "fileVersion": "3.7.304.26"
+          }
+        }
+      },
+      "AWSSDK.Rekognition/3.7.304.2": {
+        "dependencies": {
+          "AWSSDK.Core": "3.7.304.26"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/AWSSDK.Rekognition.dll": {
+            "assemblyVersion": "3.3.0.0",
+            "fileVersion": "3.7.304.2"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "addFace/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AWSSDK.Core/3.7.304.26": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rm5RS5mLiKvzH2EgwGGvXTWhcClBdmj000KuNyrihwbfof6FaTIIXlutFgXUFChqDzb/6c0k0nrkWGd+Ht3oww==",
+      "path": "awssdk.core/3.7.304.26",
+      "hashPath": "awssdk.core.3.7.304.26.nupkg.sha512"
+    },
+    "AWSSDK.Rekognition/3.7.304.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Dz7NYRcyKJxp5Pe4tdlM6uHcUarmArU/hbM03pCQpRhXjoEkrRlQjqkWKer9i2sqd/BZZA1Xm5FGTYAgciSN6g==",
+      "path": "awssdk.rekognition/3.7.304.2",
+      "hashPath": "awssdk.rekognition.3.7.304.2.nupkg.sha512"
+    }
+  }
+}

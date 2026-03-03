@@ -1,0 +1,498 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="QLChamCongModelStoreContainer" CdmEntityContainer="QLChamCongEntities">
+    <EntitySetMapping Name="BACLUONGs">
+      <EntityTypeMapping TypeName="QLChamCongModel.BACLUONG">
+        <MappingFragment StoreEntitySet="BACLUONG">
+          <ScalarProperty Name="Ghichu" ColumnName="Ghichu" />
+          <ScalarProperty Name="Heso" ColumnName="Heso" />
+          <ScalarProperty Name="Tenbac" ColumnName="Tenbac" />
+          <ScalarProperty Name="Mangach" ColumnName="Mangach" />
+          <ScalarProperty Name="Mabac" ColumnName="Mabac" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="BANGCONGs">
+      <EntityTypeMapping TypeName="QLChamCongModel.BANGCONG">
+        <MappingFragment StoreEntitySet="BANGCONG">
+          <ScalarProperty Name="MaLC" ColumnName="MaLC" />
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+          <ScalarProperty Name="giora" ColumnName="giora" />
+          <ScalarProperty Name="giovao" ColumnName="giovao" />
+          <ScalarProperty Name="Ngay" ColumnName="Ngay" />
+          <ScalarProperty Name="IDCong" ColumnName="IDCong" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="BANGCONG_NHANVIEN_CHITIET">
+      <EntityTypeMapping TypeName="QLChamCongModel.BANGCONG_NHANVIEN_CHITIET">
+        <MappingFragment StoreEntitySet="BANGCONG_NHANVIEN_CHITIET">
+          <ScalarProperty Name="UPDATE_DATE" ColumnName="UPDATE_DATE" />
+          <ScalarProperty Name="UPDATE_BY" ColumnName="UPDATE_BY" />
+          <ScalarProperty Name="CREATE_DAE" ColumnName="CREATE_DAE" />
+          <ScalarProperty Name="CREATE_BY" ColumnName="CREATE_BY" />
+          <ScalarProperty Name="GHICHU" ColumnName="GHICHU" />
+          <ScalarProperty Name="KYHIEU" ColumnName="KYHIEU" />
+          <ScalarProperty Name="NGAYKHONGPHEP" ColumnName="NGAYKHONGPHEP" />
+          <ScalarProperty Name="NGAYCONG" ColumnName="NGAYCONG" />
+          <ScalarProperty Name="CONGCHUNHAT" ColumnName="CONGCHUNHAT" />
+          <ScalarProperty Name="CONNGAYLE" ColumnName="CONNGAYLE" />
+          <ScalarProperty Name="NGAYPHEP" ColumnName="NGAYPHEP" />
+          <ScalarProperty Name="GIORA" ColumnName="GIORA" />
+          <ScalarProperty Name="GIOVAO" ColumnName="GIOVAO" />
+          <ScalarProperty Name="THU" ColumnName="THU" />
+          <ScalarProperty Name="NGAY" ColumnName="NGAY" />
+          <ScalarProperty Name="HOTEN" ColumnName="HOTEN" />
+          <ScalarProperty Name="MANV" ColumnName="MANV" />
+          <ScalarProperty Name="MAKYCONG" ColumnName="MAKYCONG" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="BAOHIEMs">
+      <EntityTypeMapping TypeName="QLChamCongModel.BAOHIEM">
+        <MappingFragment StoreEntitySet="BAOHIEM">
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+          <ScalarProperty Name="Noikhambenh" ColumnName="Noikhambenh" />
+          <ScalarProperty Name="Noicap" ColumnName="Noicap" />
+          <ScalarProperty Name="Ngaycap" ColumnName="Ngaycap" />
+          <ScalarProperty Name="Sobh" ColumnName="Sobh" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CHECKINs">
+      <EntityTypeMapping TypeName="QLChamCongModel.CHECKIN">
+        <MappingFragment StoreEntitySet="CHECKIN">
+          <ScalarProperty Name="HinhAnh" ColumnName="HinhAnh" />
+          <ScalarProperty Name="Giovao" ColumnName="Giovao" />
+          <ScalarProperty Name="Ngay" ColumnName="Ngay" />
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CHECKOUTs">
+      <EntityTypeMapping TypeName="QLChamCongModel.CHECKOUT">
+        <MappingFragment StoreEntitySet="CHECKOUT">
+          <ScalarProperty Name="HinhAnh" ColumnName="HinhAnh" />
+          <ScalarProperty Name="Giora" ColumnName="Giora" />
+          <ScalarProperty Name="Ngay" ColumnName="Ngay" />
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CHITIETPHANCAs">
+      <EntityTypeMapping TypeName="QLChamCongModel.CHITIETPHANCA">
+        <MappingFragment StoreEntitySet="CHITIETPHANCA">
+          <ScalarProperty Name="D31" ColumnName="D31" />
+          <ScalarProperty Name="D30" ColumnName="D30" />
+          <ScalarProperty Name="D29" ColumnName="D29" />
+          <ScalarProperty Name="D28" ColumnName="D28" />
+          <ScalarProperty Name="D27" ColumnName="D27" />
+          <ScalarProperty Name="D26" ColumnName="D26" />
+          <ScalarProperty Name="D25" ColumnName="D25" />
+          <ScalarProperty Name="D24" ColumnName="D24" />
+          <ScalarProperty Name="D23" ColumnName="D23" />
+          <ScalarProperty Name="D22" ColumnName="D22" />
+          <ScalarProperty Name="D21" ColumnName="D21" />
+          <ScalarProperty Name="D20" ColumnName="D20" />
+          <ScalarProperty Name="D19" ColumnName="D19" />
+          <ScalarProperty Name="D18" ColumnName="D18" />
+          <ScalarProperty Name="D17" ColumnName="D17" />
+          <ScalarProperty Name="D16" ColumnName="D16" />
+          <ScalarProperty Name="D15" ColumnName="D15" />
+          <ScalarProperty Name="D14" ColumnName="D14" />
+          <ScalarProperty Name="D13" ColumnName="D13" />
+          <ScalarProperty Name="D12" ColumnName="D12" />
+          <ScalarProperty Name="D11" ColumnName="D11" />
+          <ScalarProperty Name="D10" ColumnName="D10" />
+          <ScalarProperty Name="D9" ColumnName="D9" />
+          <ScalarProperty Name="D8" ColumnName="D8" />
+          <ScalarProperty Name="D7" ColumnName="D7" />
+          <ScalarProperty Name="D6" ColumnName="D6" />
+          <ScalarProperty Name="D5" ColumnName="D5" />
+          <ScalarProperty Name="D4" ColumnName="D4" />
+          <ScalarProperty Name="D3" ColumnName="D3" />
+          <ScalarProperty Name="D2" ColumnName="D2" />
+          <ScalarProperty Name="D1" ColumnName="D1" />
+          <ScalarProperty Name="IDLC" ColumnName="IDLC" />
+          <ScalarProperty Name="Tennv" ColumnName="Tennv" />
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+          <ScalarProperty Name="MaPhanCa" ColumnName="MaPhanCa" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CHITIETPHUCAPs">
+      <EntityTypeMapping TypeName="QLChamCongModel.CHITIETPHUCAP">
+        <MappingFragment StoreEntitySet="CHITIETPHUCAP">
+          <ScalarProperty Name="Update_date" ColumnName="Update_date" />
+          <ScalarProperty Name="Update_by" ColumnName="Update_by" />
+          <ScalarProperty Name="Delete_date" ColumnName="Delete_date" />
+          <ScalarProperty Name="Delete_by" ColumnName="Delete_by" />
+          <ScalarProperty Name="Create_date" ColumnName="Create_date" />
+          <ScalarProperty Name="Create_by" ColumnName="Create_by" />
+          <ScalarProperty Name="Noidung" ColumnName="Noidung" />
+          <ScalarProperty Name="Ngay" ColumnName="Ngay" />
+          <ScalarProperty Name="Maphucap" ColumnName="Maphucap" />
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CHUCVUs">
+      <EntityTypeMapping TypeName="QLChamCongModel.CHUCVU">
+        <MappingFragment StoreEntitySet="CHUCVU">
+          <ScalarProperty Name="Ghichu" ColumnName="Ghichu" />
+          <ScalarProperty Name="Captren" ColumnName="Captren" />
+          <ScalarProperty Name="Tenchucvu" ColumnName="Tenchucvu" />
+          <ScalarProperty Name="Machucvu" ColumnName="Machucvu" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CONFIGs">
+      <EntityTypeMapping TypeName="QLChamCongModel.CONFIG">
+        <MappingFragment StoreEntitySet="CONFIG">
+          <ScalarProperty Name="Value" ColumnName="Value" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CONGTACs">
+      <EntityTypeMapping TypeName="QLChamCongModel.CONGTAC">
+        <MappingFragment StoreEntitySet="CONGTAC">
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+          <ScalarProperty Name="Ngayky" ColumnName="Ngayky" />
+          <ScalarProperty Name="Chucvu" ColumnName="Chucvu" />
+          <ScalarProperty Name="Nguoiky" ColumnName="Nguoiky" />
+          <ScalarProperty Name="Sotien" ColumnName="Sotien" />
+          <ScalarProperty Name="Denngay" ColumnName="Denngay" />
+          <ScalarProperty Name="Tungay" ColumnName="Tungay" />
+          <ScalarProperty Name="Noicongtac" ColumnName="Noicongtac" />
+          <ScalarProperty Name="Tencongviec" ColumnName="Tencongviec" />
+          <ScalarProperty Name="Macongtac" ColumnName="Macongtac" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="HOPDONGLDs">
+      <EntityTypeMapping TypeName="QLChamCongModel.HOPDONGLD">
+        <MappingFragment StoreEntitySet="HOPDONGLD">
+          <ScalarProperty Name="Ngaykt" ColumnName="Ngaykt" />
+          <ScalarProperty Name="Noidung" ColumnName="Noidung" />
+          <ScalarProperty Name="Delete_date" ColumnName="Delete_date" />
+          <ScalarProperty Name="Delete_by" ColumnName="Delete_by" />
+          <ScalarProperty Name="Update_date" ColumnName="Update_date" />
+          <ScalarProperty Name="Update_by" ColumnName="Update_by" />
+          <ScalarProperty Name="Create_date" ColumnName="Create_date" />
+          <ScalarProperty Name="Create_by" ColumnName="Create_by" />
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+          <ScalarProperty Name="Luongcoban" ColumnName="Luongcoban" />
+          <ScalarProperty Name="Thoihan" ColumnName="Thoihan" />
+          <ScalarProperty Name="Ngayky" ColumnName="Ngayky" />
+          <ScalarProperty Name="Ngaybatdau" ColumnName="Ngaybatdau" />
+          <ScalarProperty Name="Sohd" ColumnName="Sohd" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="KHENTHUONGs">
+      <EntityTypeMapping TypeName="QLChamCongModel.KHENTHUONG">
+        <MappingFragment StoreEntitySet="KHENTHUONG">
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+          <ScalarProperty Name="Ngayky" ColumnName="Ngayky" />
+          <ScalarProperty Name="Chucvu" ColumnName="Chucvu" />
+          <ScalarProperty Name="Nguoiky" ColumnName="Nguoiky" />
+          <ScalarProperty Name="Ghichu" ColumnName="Ghichu" />
+          <ScalarProperty Name="Sotien" ColumnName="Sotien" />
+          <ScalarProperty Name="Hinhthuc" ColumnName="Hinhthuc" />
+          <ScalarProperty Name="Ngaykhenthuong" ColumnName="Ngaykhenthuong" />
+          <ScalarProperty Name="Noidung" ColumnName="Noidung" />
+          <ScalarProperty Name="Makhenthuong" ColumnName="Makhenthuong" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="KYCONGs">
+      <EntityTypeMapping TypeName="QLChamCongModel.KYCONG">
+        <MappingFragment StoreEntitySet="KYCONG">
+          <ScalarProperty Name="TRANGTHAI" ColumnName="TRANGTHAI" />
+          <ScalarProperty Name="NGAYCONGTRONGTHANG" ColumnName="NGAYCONGTRONGTHANG" />
+          <ScalarProperty Name="NGAYTINHCONG" ColumnName="NGAYTINHCONG" />
+          <ScalarProperty Name="KHOA" ColumnName="KHOA" />
+          <ScalarProperty Name="NAM" ColumnName="NAM" />
+          <ScalarProperty Name="THANG" ColumnName="THANG" />
+          <ScalarProperty Name="MAKYCONG" ColumnName="MAKYCONG" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="KYCONGCHITIETs">
+      <EntityTypeMapping TypeName="QLChamCongModel.KYCONGCHITIET">
+        <MappingFragment StoreEntitySet="KYCONGCHITIET">
+          <ScalarProperty Name="TONGNGAYCONG" ColumnName="TONGNGAYCONG" />
+          <ScalarProperty Name="NGHIKHONGPHEP" ColumnName="NGHIKHONGPHEP" />
+          <ScalarProperty Name="CONGCHUNHAT" ColumnName="CONGCHUNHAT" />
+          <ScalarProperty Name="CONGNGAYLE" ColumnName="CONGNGAYLE" />
+          <ScalarProperty Name="NGAYPHEP" ColumnName="NGAYPHEP" />
+          <ScalarProperty Name="NGAYCONG" ColumnName="NGAYCONG" />
+          <ScalarProperty Name="D31" ColumnName="D31" />
+          <ScalarProperty Name="D30" ColumnName="D30" />
+          <ScalarProperty Name="D29" ColumnName="D29" />
+          <ScalarProperty Name="D28" ColumnName="D28" />
+          <ScalarProperty Name="D27" ColumnName="D27" />
+          <ScalarProperty Name="D26" ColumnName="D26" />
+          <ScalarProperty Name="D25" ColumnName="D25" />
+          <ScalarProperty Name="D24" ColumnName="D24" />
+          <ScalarProperty Name="D23" ColumnName="D23" />
+          <ScalarProperty Name="D22" ColumnName="D22" />
+          <ScalarProperty Name="D21" ColumnName="D21" />
+          <ScalarProperty Name="D20" ColumnName="D20" />
+          <ScalarProperty Name="D19" ColumnName="D19" />
+          <ScalarProperty Name="D18" ColumnName="D18" />
+          <ScalarProperty Name="D17" ColumnName="D17" />
+          <ScalarProperty Name="D16" ColumnName="D16" />
+          <ScalarProperty Name="D15" ColumnName="D15" />
+          <ScalarProperty Name="D14" ColumnName="D14" />
+          <ScalarProperty Name="D13" ColumnName="D13" />
+          <ScalarProperty Name="D12" ColumnName="D12" />
+          <ScalarProperty Name="D11" ColumnName="D11" />
+          <ScalarProperty Name="D10" ColumnName="D10" />
+          <ScalarProperty Name="D9" ColumnName="D9" />
+          <ScalarProperty Name="D8" ColumnName="D8" />
+          <ScalarProperty Name="D7" ColumnName="D7" />
+          <ScalarProperty Name="D6" ColumnName="D6" />
+          <ScalarProperty Name="D5" ColumnName="D5" />
+          <ScalarProperty Name="D4" ColumnName="D4" />
+          <ScalarProperty Name="D3" ColumnName="D3" />
+          <ScalarProperty Name="D2" ColumnName="D2" />
+          <ScalarProperty Name="D1" ColumnName="D1" />
+          <ScalarProperty Name="TENNV" ColumnName="TENNV" />
+          <ScalarProperty Name="MANV" ColumnName="MANV" />
+          <ScalarProperty Name="MAKYCONG" ColumnName="MAKYCONG" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="KYLUATs">
+      <EntityTypeMapping TypeName="QLChamCongModel.KYLUAT">
+        <MappingFragment StoreEntitySet="KYLUAT">
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+          <ScalarProperty Name="Ngayky" ColumnName="Ngayky" />
+          <ScalarProperty Name="Chucvu" ColumnName="Chucvu" />
+          <ScalarProperty Name="Nguoiky" ColumnName="Nguoiky" />
+          <ScalarProperty Name="Ghichu" ColumnName="Ghichu" />
+          <ScalarProperty Name="Sotien" ColumnName="Sotien" />
+          <ScalarProperty Name="Hinhthuc" ColumnName="Hinhthuc" />
+          <ScalarProperty Name="Ngaykyluat" ColumnName="Ngaykyluat" />
+          <ScalarProperty Name="Ngayxayra" ColumnName="Ngayxayra" />
+          <ScalarProperty Name="Tenkyluat" ColumnName="Tenkyluat" />
+          <ScalarProperty Name="Makyluat" ColumnName="Makyluat" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="LOAICAs">
+      <EntityTypeMapping TypeName="QLChamCongModel.LOAICA">
+        <MappingFragment StoreEntitySet="LOAICA">
+          <ScalarProperty Name="Ghichu" ColumnName="Ghichu" />
+          <ScalarProperty Name="Heso" ColumnName="Heso" />
+          <ScalarProperty Name="Giora" ColumnName="Giora" />
+          <ScalarProperty Name="Giovao" ColumnName="Giovao" />
+          <ScalarProperty Name="TenLC" ColumnName="TenLC" />
+          <ScalarProperty Name="IDLC" ColumnName="IDLC" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="LOAICONGs">
+      <EntityTypeMapping TypeName="QLChamCongModel.LOAICONG">
+        <MappingFragment StoreEntitySet="LOAICONG">
+          <ScalarProperty Name="Ghichu" ColumnName="Ghichu" />
+          <ScalarProperty Name="Heso" ColumnName="Heso" />
+          <ScalarProperty Name="TenLC" ColumnName="TenLC" />
+          <ScalarProperty Name="IDLC" ColumnName="IDLC" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="NGACHLUONGs">
+      <EntityTypeMapping TypeName="QLChamCongModel.NGACHLUONG">
+        <MappingFragment StoreEntitySet="NGACHLUONG">
+          <ScalarProperty Name="Ghichu" ColumnName="Ghichu" />
+          <ScalarProperty Name="Tenngach" ColumnName="Tenngach" />
+          <ScalarProperty Name="Mangach" ColumnName="Mangach" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="NGHIPHEPs">
+      <EntityTypeMapping TypeName="QLChamCongModel.NGHIPHEP">
+        <MappingFragment StoreEntitySet="NGHIPHEP">
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+          <ScalarProperty Name="Lydo" ColumnName="Lydo" />
+          <ScalarProperty Name="Ngaynghi" ColumnName="Ngaynghi" />
+          <ScalarProperty Name="Maphep" ColumnName="Maphep" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="NHANVIENs">
+      <EntityTypeMapping TypeName="QLChamCongModel.NHANVIEN">
+        <MappingFragment StoreEntitySet="NHANVIEN">
+          <ScalarProperty Name="CCCD" ColumnName="CCCD" />
+          <ScalarProperty Name="Hinhanh" ColumnName="Hinhanh" />
+          <ScalarProperty Name="MaTD" ColumnName="MaTD" />
+          <ScalarProperty Name="Mapb" ColumnName="Mapb" />
+          <ScalarProperty Name="Machucvu" ColumnName="Machucvu" />
+          <ScalarProperty Name="Diachi" ColumnName="Diachi" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="SDT" ColumnName="SDT" />
+          <ScalarProperty Name="Ngaysinh" ColumnName="Ngaysinh" />
+          <ScalarProperty Name="Gioitinh" ColumnName="Gioitinh" />
+          <ScalarProperty Name="Tennv" ColumnName="Tennv" />
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="NHANVIEN_LENLUONG">
+      <EntityTypeMapping TypeName="QLChamCongModel.NHANVIEN_LENLUONG">
+        <MappingFragment StoreEntitySet="NHANVIEN_LENLUONG">
+          <ScalarProperty Name="Ghichu" ColumnName="Ghichu" />
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+          <ScalarProperty Name="Update_date" ColumnName="Update_date" />
+          <ScalarProperty Name="Update_by" ColumnName="Update_by" />
+          <ScalarProperty Name="Delete_date" ColumnName="Delete_date" />
+          <ScalarProperty Name="Delete_by" ColumnName="Delete_by" />
+          <ScalarProperty Name="Create_date" ColumnName="Create_date" />
+          <ScalarProperty Name="Create_by" ColumnName="Create_by" />
+          <ScalarProperty Name="Ngayky" ColumnName="Ngayky" />
+          <ScalarProperty Name="Ngaylenluong" ColumnName="Ngaylenluong" />
+          <ScalarProperty Name="Hesomoi" ColumnName="Hesomoi" />
+          <ScalarProperty Name="Hesohientai" ColumnName="Hesohientai" />
+          <ScalarProperty Name="SoHD" ColumnName="SoHD" />
+          <ScalarProperty Name="SoQD" ColumnName="SoQD" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PHANCAs">
+      <EntityTypeMapping TypeName="QLChamCongModel.PHANCA">
+        <MappingFragment StoreEntitySet="PHANCA">
+          <ScalarProperty Name="TRANGTHAI" ColumnName="TRANGTHAI" />
+          <ScalarProperty Name="NAM" ColumnName="NAM" />
+          <ScalarProperty Name="THANG" ColumnName="THANG" />
+          <ScalarProperty Name="MAPHANCA" ColumnName="MAPHANCA" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PHANCA_NHANVIEN_CHITIET">
+      <EntityTypeMapping TypeName="QLChamCongModel.PHANCA_NHANVIEN_CHITIET">
+        <MappingFragment StoreEntitySet="PHANCA_NHANVIEN_CHITIET">
+          <ScalarProperty Name="UPDATE_DATE" ColumnName="UPDATE_DATE" />
+          <ScalarProperty Name="UPDATE_BY" ColumnName="UPDATE_BY" />
+          <ScalarProperty Name="CREATE_DAE" ColumnName="CREATE_DAE" />
+          <ScalarProperty Name="CREATE_BY" ColumnName="CREATE_BY" />
+          <ScalarProperty Name="GHICHU" ColumnName="GHICHU" />
+          <ScalarProperty Name="KYHIEU" ColumnName="KYHIEU" />
+          <ScalarProperty Name="TENLC" ColumnName="TENLC" />
+          <ScalarProperty Name="IDLC" ColumnName="IDLC" />
+          <ScalarProperty Name="THU" ColumnName="THU" />
+          <ScalarProperty Name="NGAY" ColumnName="NGAY" />
+          <ScalarProperty Name="TENNV" ColumnName="TENNV" />
+          <ScalarProperty Name="MANV" ColumnName="MANV" />
+          <ScalarProperty Name="MAPHANCA" ColumnName="MAPHANCA" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PHONGBANs">
+      <EntityTypeMapping TypeName="QLChamCongModel.PHONGBAN">
+        <MappingFragment StoreEntitySet="PHONGBAN">
+          <ScalarProperty Name="SDT" ColumnName="SDT" />
+          <ScalarProperty Name="Soluongnv" ColumnName="Soluongnv" />
+          <ScalarProperty Name="Tenpb" ColumnName="Tenpb" />
+          <ScalarProperty Name="Mapb" ColumnName="Mapb" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PHUCAPs">
+      <EntityTypeMapping TypeName="QLChamCongModel.PHUCAP">
+        <MappingFragment StoreEntitySet="PHUCAP">
+          <ScalarProperty Name="Ghichu" ColumnName="Ghichu" />
+          <ScalarProperty Name="Sotien" ColumnName="Sotien" />
+          <ScalarProperty Name="Tenphucap" ColumnName="Tenphucap" />
+          <ScalarProperty Name="Maphucap" ColumnName="Maphucap" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SYS_Quyen">
+      <EntityTypeMapping TypeName="QLChamCongModel.SYS_Quyen">
+        <MappingFragment StoreEntitySet="SYS_Quyen">
+          <ScalarProperty Name="Description" ColumnName="Description" />
+          <ScalarProperty Name="Rolename" ColumnName="Rolename" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TANGCAs">
+      <EntityTypeMapping TypeName="QLChamCongModel.TANGCA">
+        <MappingFragment StoreEntitySet="TANGCA">
+          <ScalarProperty Name="Update_date" ColumnName="Update_date" />
+          <ScalarProperty Name="Update_by" ColumnName="Update_by" />
+          <ScalarProperty Name="Delete_date" ColumnName="Delete_date" />
+          <ScalarProperty Name="Delete_by" ColumnName="Delete_by" />
+          <ScalarProperty Name="Create_date" ColumnName="Create_date" />
+          <ScalarProperty Name="Create_by" ColumnName="Create_by" />
+          <ScalarProperty Name="Ghichu" ColumnName="Ghichu" />
+          <ScalarProperty Name="IDLTC" ColumnName="IDLTC" />
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+          <ScalarProperty Name="Sotien" ColumnName="Sotien" />
+          <ScalarProperty Name="Sogio" ColumnName="Sogio" />
+          <ScalarProperty Name="Ngaydk" ColumnName="Ngaydk" />
+          <ScalarProperty Name="Ngay" ColumnName="Ngay" />
+          <ScalarProperty Name="Thang" ColumnName="Thang" />
+          <ScalarProperty Name="Nam" ColumnName="Nam" />
+          <ScalarProperty Name="IDTangCa" ColumnName="IDTangCa" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="THAYDOIBACLUONGs">
+      <EntityTypeMapping TypeName="QLChamCongModel.THAYDOIBACLUONG">
+        <MappingFragment StoreEntitySet="THAYDOIBACLUONG">
+          <ScalarProperty Name="Mangach" ColumnName="Mangach" />
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+          <ScalarProperty Name="Mabac" ColumnName="Mabac" />
+          <ScalarProperty Name="Nguoiky" ColumnName="Nguoiky" />
+          <ScalarProperty Name="Chucvu" ColumnName="Chucvu" />
+          <ScalarProperty Name="Ngayky" ColumnName="Ngayky" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TRINHDOes">
+      <EntityTypeMapping TypeName="QLChamCongModel.TRINHDO">
+        <MappingFragment StoreEntitySet="TRINHDO">
+          <ScalarProperty Name="Hocham" ColumnName="Hocham" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="UNGLUONGs">
+      <EntityTypeMapping TypeName="QLChamCongModel.UNGLUONG">
+        <MappingFragment StoreEntitySet="UNGLUONG">
+          <ScalarProperty Name="Update_date" ColumnName="Update_date" />
+          <ScalarProperty Name="Update_by" ColumnName="Update_by" />
+          <ScalarProperty Name="Delete_date" ColumnName="Delete_date" />
+          <ScalarProperty Name="Delete_by" ColumnName="Delete_by" />
+          <ScalarProperty Name="Create_date" ColumnName="Create_date" />
+          <ScalarProperty Name="Create_by" ColumnName="Create_by" />
+          <ScalarProperty Name="Manv" ColumnName="Manv" />
+          <ScalarProperty Name="Lydo" ColumnName="Lydo" />
+          <ScalarProperty Name="Sotien" ColumnName="Sotien" />
+          <ScalarProperty Name="Ngayung" ColumnName="Ngayung" />
+          <ScalarProperty Name="Ngay" ColumnName="Ngay" />
+          <ScalarProperty Name="Thang" ColumnName="Thang" />
+          <ScalarProperty Name="Nam" ColumnName="Nam" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <AssociationSetMapping Name="SYS_PhanQuyen" TypeName="QLChamCongModel.SYS_PhanQuyen" StoreEntitySet="SYS_PhanQuyen">
+      <EndProperty Name="SYS_Quyen">
+        <ScalarProperty Name="ID" ColumnName="IDRole" />
+      </EndProperty>
+      <EndProperty Name="NHANVIEN">
+        <ScalarProperty Name="Manv" ColumnName="Manv" />
+      </EndProperty>
+    </AssociationSetMapping>
+  </EntityContainerMapping>
+</Mapping>

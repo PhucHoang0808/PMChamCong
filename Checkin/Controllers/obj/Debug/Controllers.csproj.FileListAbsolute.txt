@@ -1,0 +1,15 @@
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\bin\Debug\Controllers.dll.config
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\bin\Debug\Controllers.dll
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\bin\Debug\Controllers.pdb
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\bin\Debug\EntityFramework.dll
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\bin\Debug\EntityFramework.SqlServer.dll
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\bin\Debug\Models.dll
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\bin\Debug\Models.pdb
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\bin\Debug\Models.dll.config
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\bin\Debug\EntityFramework.xml
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\bin\Debug\EntityFramework.SqlServer.xml
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\obj\Debug\Controllers.csproj.AssemblyReference.cache
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\obj\Debug\Controllers.csproj.CoreCompileInputs.cache
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\obj\Debug\Controllers.csproj.CopyComplete
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\obj\Debug\Controllers.dll
+D:\Mon_Hoc\Nam_4\HK2 2023_2024\LVTN\Checkin\Controllers\obj\Debug\Controllers.pdb

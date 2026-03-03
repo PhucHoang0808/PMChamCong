@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{07D391F8-9A45-40DF-A2E6-0816D9A1294B}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Controllers</RootNamespace>
+    <AssemblyName>Controllers</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BacLuongControllers.cs" />
+    <Compile Include="BacNhanVienControllers.cs" />
+    <Compile Include="BangCong_NV_CT_Controllers.cs" />
+    <Compile Include="BangLuongControllers.cs" />
+    <Compile Include="BaoHiemController.cs" />
+    <Compile Include="ChiTietPhanCaControllers.cs" />
+    <Compile Include="ChucVuController.cs" />
+    <Compile Include="DTO\BacLuongDTO.cs" />
+    <Compile Include="DTO\BacNhanVienDTO.cs" />
+    <Compile Include="DTO\BaoHiemDTO.cs" />
+    <Compile Include="DTO\ChiTietPhuCapDTO.cs" />
+    <Compile Include="DTO\HopDong_DTO.cs" />
+    <Compile Include="DTO\KhenThuongDTO.cs" />
+    <Compile Include="DTO\KyLuatDTO.cs" />
+    <Compile Include="DTO\NhanVienDTO.cs" />
+    <Compile Include="DTO\NVTV_DTO.cs" />
+    <Compile Include="DTO\NV_LL_DTO.cs" />
+    <Compile Include="DTO\TangCaDTO.cs" />
+    <Compile Include="DTO\UngLuongDTO.cs" />
+    <Compile Include="Func\ChamCongFunc.cs" />
+    <Compile Include="HDLDControllers.cs" />
+    <Compile Include="KhenThuongControllers.cs" />
+    <Compile Include="KyCongChiTietControllers.cs" />
+    <Compile Include="KyCongControllers.cs" />
+    <Compile Include="KyLuatControllers.cs" />
+    <Compile Include="LenLuongControllers.cs" />
+    <Compile Include="LoaiCaControllers.cs" />
+    <Compile Include="LoaiCongControllers.cs" />
+    <Compile Include="LoginController.cs" />
+    <Compile Include="NgachLuongControllers.cs" />
+    <Compile Include="NhanVienController.cs" />
+    <Compile Include="NhanVien_NghiViec_Controllers.cs" />
+    <Compile Include="PhanCaControllers.cs" />
+    <Compile Include="PhanCa_NV_CT_Controllers.cs" />
+    <Compile Include="PhongBan.cs" />
+    <Compile Include="ChiTietPhuCapControllers.cs" />
+    <Compile Include="PhuCapController.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Sys_Config.cs" />
+    <Compile Include="TangCaControllers.cs" />
+    <Compile Include="TrinhDoController.cs" />
+    <Compile Include="UngLuongControllers.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Models\Models.csproj">
+      <Project>{a98045c6-974b-4c5b-8ff6-2d22401669c0}</Project>
+      <Name>Models</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="5a84c955f34046f9848fbe16e09aaec4" Name="Diagram1" ZoomLevel="51">
+        <EntityTypeShape EntityType="QLChamCongModel.BACLUONG" Width="1.5" PointX="3" PointY="30.125" />
+        <EntityTypeShape EntityType="QLChamCongModel.BANGCONG" Width="1.5" PointX="0.75" PointY="0.75" />
+        <EntityTypeShape EntityType="QLChamCongModel.BANGCONG_NHANVIEN_CHITIET" Width="1.5" PointX="8.25" PointY="29.875" />
+        <EntityTypeShape EntityType="QLChamCongModel.BANGLUONG" Width="1.5" PointX="2.75" PointY="0.75" />
+        <EntityTypeShape EntityType="QLChamCongModel.BAOHIEM" Width="1.5" PointX="5.25" PointY="87.375" />
+        <EntityTypeShape EntityType="QLChamCongModel.CHECKIN" Width="1.5" PointX="4.75" PointY="0.75" />
+        <EntityTypeShape EntityType="QLChamCongModel.CHECKOUT" Width="1.5" PointX="4.75" PointY="3.75" />
+        <EntityTypeShape EntityType="QLChamCongModel.CHITIETPHANCA" Width="1.5" PointX="8.25" PointY="41.25" />
+        <EntityTypeShape EntityType="QLChamCongModel.CHITIETPHUCAP" Width="1.5" PointX="5.25" PointY="36.75" />
+        <EntityTypeShape EntityType="QLChamCongModel.CHUCVU" Width="1.5" PointX="0.75" PointY="34" />
+        <EntityTypeShape EntityType="QLChamCongModel.CONFIG" Width="1.5" PointX="6.75" PointY="0.75" />
+        <EntityTypeShape EntityType="QLChamCongModel.CONGTAC" Width="1.5" PointX="5.25" PointY="75.625" />
+        <EntityTypeShape EntityType="QLChamCongModel.HOPDONGLD" Width="1.5" PointX="5.25" PointY="79.5" />
+        <EntityTypeShape EntityType="QLChamCongModel.KHENTHUONG" Width="1.5" PointX="5.25" PointY="71.75" />
+        <EntityTypeShape EntityType="QLChamCongModel.KYCONG" Width="1.5" PointX="6" PointY="21" />
+        <EntityTypeShape EntityType="QLChamCongModel.KYCONGCHITIET" Width="1.5" PointX="11.25" PointY="33.75" />
+        <EntityTypeShape EntityType="QLChamCongModel.KYLUAT" Width="1.5" PointX="5.25" PointY="90.25" />
+        <EntityTypeShape EntityType="QLChamCongModel.LOAICA" Width="1.5" PointX="6" PointY="29.625" />
+        <EntityTypeShape EntityType="QLChamCongModel.LOAICONG" Width="1.5" PointX="0.75" PointY="6.75" />
+        <EntityTypeShape EntityType="QLChamCongModel.NGACHLUONG" Width="1.5" PointX="0.75" PointY="30.5" />
+        <EntityTypeShape EntityType="QLChamCongModel.NGHIPHEP" Width="1.5" PointX="5.25" PointY="84.375" />
+        <EntityTypeShape EntityType="QLChamCongModel.NHANVIEN" Width="1.5" PointX="3" PointY="35" />
+        <EntityTypeShape EntityType="QLChamCongModel.NHANVIEN_LENLUONG" Width="1.5" PointX="7.5" PointY="79.625" />
+        <EntityTypeShape EntityType="QLChamCongModel.NHANVIEN_THOIVIEC" Width="1.5" PointX="5.25" PointY="25.375" />
+        <EntityTypeShape EntityType="QLChamCongModel.PHANCA" Width="1.5" PointX="6" PointY="46.875" />
+        <EntityTypeShape EntityType="QLChamCongModel.PHANCA_NHANVIEN_CHITIET" Width="1.5" PointX="8.25" PointY="36.25" />
+        <EntityTypeShape EntityType="QLChamCongModel.PHONGBAN" Width="1.5" PointX="0.75" PointY="40.75" />
+        <EntityTypeShape EntityType="QLChamCongModel.PHUCAP" Width="1.5" PointX="3" PointY="43.375" />
+        <EntityTypeShape EntityType="QLChamCongModel.TANGCA" Width="1.5" PointX="5.25" PointY="41.125" />
+        <EntityTypeShape EntityType="QLChamCongModel.THAYDOIBACLUONG" Width="1.5" PointX="5.25" PointY="33.125" />
+        <EntityTypeShape EntityType="QLChamCongModel.TRINHDO" Width="1.5" PointX="0.75" PointY="37.5" />
+        <EntityTypeShape EntityType="QLChamCongModel.UNGLUONG" Width="1.5" PointX="2.75" PointY="6.75" />
+        <AssociationConnector Association="QLChamCongModel.FK_BACLUONG_NGACHLUONG" />
+        <AssociationConnector Association="QLChamCongModel.FK_THAYDOIBACLUONG_BACLUONG" />
+        <AssociationConnector Association="QLChamCongModel.FK_BANGCONG_NHANVIEN_CHITIET_KYCONG" />
+        <AssociationConnector Association="QLChamCongModel.FK_BANGCONG_NHANVIEN_CHITIET_NHANVIEN" />
+        <AssociationConnector Association="QLChamCongModel.FK_BAOHIEM_NHANVIEN" />
+        <AssociationConnector Association="QLChamCongModel.FK_CHITIETPHANCA_NHANVIEN" />
+        <AssociationConnector Association="QLChamCongModel.FK_CHITIETPHANCA_PHANCA" />
+        <AssociationConnector Association="QLChamCongModel.FK_CHITIETPHUCAP_NHANVIEN1" />
+        <AssociationConnector Association="QLChamCongModel.FK_CHITIETPHUCAP_PHUCAP" />
+        <AssociationConnector Association="QLChamCongModel.FK_NHANVIEN_CHUCVU" />
+        <AssociationConnector Association="QLChamCongModel.FK_CONGTAC_NHANVIEN" />
+        <AssociationConnector Association="QLChamCongModel.FK_HOPDONGLD_NHANVIEN" />
+        <AssociationConnector Association="QLChamCongModel.FK_NHANVIEN_LENLUONG_HOPDONGLD" />
+        <AssociationConnector Association="QLChamCongModel.FK_KHENTHUONG_NHANVIEN" />
+        <AssociationConnector Association="QLChamCongModel.FK_KYCONGCHITIET_KYCONG" />
+        <AssociationConnector Association="QLChamCongModel.FK_KYCONGCHITIET_NHANVIEN" />
+        <AssociationConnector Association="QLChamCongModel.FK_KYLUAT_NHANVIEN" />
+        <AssociationConnector Association="QLChamCongModel.FK_PHANCA_NHANVIEN_CHITIET_LOAICA" />
+        <AssociationConnector Association="QLChamCongModel.FK_TANGCA_LOAICA" />
+        <AssociationConnector Association="QLChamCongModel.FK_NGHIPHEP_NHANVIEN" />
+        <AssociationConnector Association="QLChamCongModel.FK_NHANVIEN_PHONGBAN" />
+        <AssociationConnector Association="QLChamCongModel.FK_NHANVIEN_THOIVIEC_NHANVIEN" />
+        <AssociationConnector Association="QLChamCongModel.FK_NHANVIEN_TRINHDO" />
+        <AssociationConnector Association="QLChamCongModel.FK_PHANCA_NHANVIEN_CHITIET_NHANVIEN" />
+        <AssociationConnector Association="QLChamCongModel.FK_TANGCA_NHANVIEN" />
+        <AssociationConnector Association="QLChamCongModel.FK_THAYDOIBACLUONG_NHANVIEN" />
+        <AssociationConnector Association="QLChamCongModel.FK_PHANCA_NHANVIEN_CHITIET_PHANCA" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

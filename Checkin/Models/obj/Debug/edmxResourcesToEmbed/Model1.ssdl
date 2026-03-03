@@ -1,0 +1,757 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="QLChamCongModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="BACLUONG">
+    <Key>
+      <PropertyRef Name="Mabac" />
+    </Key>
+    <Property Name="Mabac" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Mangach" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="Tenbac" Type="nvarchar" MaxLength="50" />
+    <Property Name="Heso" Type="float" />
+    <Property Name="Ghichu" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="BANGCONG">
+    <Key>
+      <PropertyRef Name="IDCong" />
+    </Key>
+    <Property Name="IDCong" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ngay" Type="date" />
+    <Property Name="giovao" Type="time" Precision="7" />
+    <Property Name="giora" Type="time" Precision="7" />
+    <Property Name="Manv" Type="int" />
+    <Property Name="MaLC" Type="int" />
+  </EntityType>
+  <EntityType Name="BANGCONG_NHANVIEN_CHITIET">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="MAKYCONG" Type="int" />
+    <Property Name="MANV" Type="int" />
+    <Property Name="HOTEN" Type="nvarchar" MaxLength="50" />
+    <Property Name="NGAY" Type="datetime" />
+    <Property Name="THU" Type="nvarchar" MaxLength="50" />
+    <Property Name="GIOVAO" Type="nvarchar" MaxLength="50" />
+    <Property Name="GIORA" Type="nvarchar" MaxLength="50" />
+    <Property Name="NGAYPHEP" Type="float" />
+    <Property Name="CONNGAYLE" Type="float" />
+    <Property Name="CONGCHUNHAT" Type="float" />
+    <Property Name="NGAYCONG" Type="float" />
+    <Property Name="NGAYKHONGPHEP" Type="float" />
+    <Property Name="KYHIEU" Type="nvarchar" MaxLength="50" />
+    <Property Name="GHICHU" Type="nvarchar" MaxLength="500" />
+    <Property Name="CREATE_BY" Type="int" />
+    <Property Name="CREATE_DAE" Type="datetime" />
+    <Property Name="UPDATE_BY" Type="int" />
+    <Property Name="UPDATE_DATE" Type="datetime" />
+  </EntityType>
+  <EntityType Name="BAOHIEM">
+    <Key>
+      <PropertyRef Name="Sobh" />
+    </Key>
+    <Property Name="Sobh" Type="int" Nullable="false" />
+    <Property Name="Ngaycap" Type="datetime" Nullable="false" />
+    <Property Name="Noicap" Type="nvarchar" MaxLength="50" />
+    <Property Name="Noikhambenh" Type="nvarchar" MaxLength="50" />
+    <Property Name="Manv" Type="int" />
+  </EntityType>
+  <EntityType Name="CHECKIN">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Manv" Type="int" />
+    <Property Name="Ngay" Type="datetime" />
+    <Property Name="Giovao" Type="nvarchar" MaxLength="50" />
+    <Property Name="HinhAnh" Type="varbinary(max)" />
+  </EntityType>
+  <EntityType Name="CHECKOUT">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Manv" Type="int" />
+    <Property Name="Ngay" Type="datetime" />
+    <Property Name="Giora" Type="nvarchar" MaxLength="50" />
+    <Property Name="HinhAnh" Type="varbinary(max)" />
+  </EntityType>
+  <EntityType Name="CHITIETPHANCA">
+    <Key>
+      <PropertyRef Name="MaPhanCa" />
+      <PropertyRef Name="Manv" />
+    </Key>
+    <Property Name="MaPhanCa" Type="int" Nullable="false" />
+    <Property Name="Manv" Type="int" Nullable="false" />
+    <Property Name="Tennv" Type="nvarchar" MaxLength="50" />
+    <Property Name="IDLC" Type="int" />
+    <Property Name="D1" Type="nvarchar" MaxLength="50" />
+    <Property Name="D2" Type="nvarchar" MaxLength="50" />
+    <Property Name="D3" Type="nvarchar" MaxLength="50" />
+    <Property Name="D4" Type="nvarchar" MaxLength="50" />
+    <Property Name="D5" Type="nvarchar" MaxLength="50" />
+    <Property Name="D6" Type="nvarchar" MaxLength="50" />
+    <Property Name="D7" Type="nvarchar" MaxLength="50" />
+    <Property Name="D8" Type="nvarchar" MaxLength="50" />
+    <Property Name="D9" Type="nvarchar" MaxLength="50" />
+    <Property Name="D10" Type="nvarchar" MaxLength="50" />
+    <Property Name="D11" Type="nvarchar" MaxLength="50" />
+    <Property Name="D12" Type="nvarchar" MaxLength="50" />
+    <Property Name="D13" Type="nvarchar" MaxLength="50" />
+    <Property Name="D14" Type="nvarchar" MaxLength="50" />
+    <Property Name="D15" Type="nvarchar" MaxLength="50" />
+    <Property Name="D16" Type="nvarchar" MaxLength="50" />
+    <Property Name="D17" Type="nvarchar" MaxLength="50" />
+    <Property Name="D18" Type="nvarchar" MaxLength="50" />
+    <Property Name="D19" Type="nvarchar" MaxLength="50" />
+    <Property Name="D20" Type="nvarchar" MaxLength="50" />
+    <Property Name="D21" Type="nvarchar" MaxLength="50" />
+    <Property Name="D22" Type="nvarchar" MaxLength="50" />
+    <Property Name="D23" Type="nvarchar" MaxLength="50" />
+    <Property Name="D24" Type="nvarchar" MaxLength="50" />
+    <Property Name="D25" Type="nvarchar" MaxLength="50" />
+    <Property Name="D26" Type="nvarchar" MaxLength="50" />
+    <Property Name="D27" Type="nvarchar" MaxLength="50" />
+    <Property Name="D28" Type="nvarchar" MaxLength="50" />
+    <Property Name="D29" Type="nvarchar" MaxLength="50" />
+    <Property Name="D30" Type="nvarchar" MaxLength="50" />
+    <Property Name="D31" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="CHITIETPHUCAP">
+    <Key>
+      <PropertyRef Name="Maphucap" />
+    </Key>
+    <Property Name="Manv" Type="int" Nullable="false" />
+    <Property Name="Maphucap" Type="int" Nullable="false" />
+    <Property Name="Ngay" Type="datetime" />
+    <Property Name="Noidung" Type="nvarchar" MaxLength="50" />
+    <Property Name="Create_by" Type="int" />
+    <Property Name="Create_date" Type="datetime" />
+    <Property Name="Delete_by" Type="int" />
+    <Property Name="Delete_date" Type="datetime" />
+    <Property Name="Update_by" Type="int" />
+    <Property Name="Update_date" Type="datetime" />
+  </EntityType>
+  <EntityType Name="CHUCVU">
+    <Key>
+      <PropertyRef Name="Machucvu" />
+    </Key>
+    <Property Name="Machucvu" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="Tenchucvu" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Captren" Type="nvarchar" MaxLength="50" />
+    <Property Name="Ghichu" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="CONFIG">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Name" Type="nvarchar" MaxLength="50" />
+    <Property Name="Value" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="CONGTAC">
+    <Key>
+      <PropertyRef Name="Macongtac" />
+    </Key>
+    <Property Name="Macongtac" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Tencongviec" Type="nvarchar" MaxLength="50" />
+    <Property Name="Noicongtac" Type="nvarchar" MaxLength="50" />
+    <Property Name="Tungay" Type="date" />
+    <Property Name="Denngay" Type="date" />
+    <Property Name="Sotien" Type="float" />
+    <Property Name="Nguoiky" Type="nvarchar" MaxLength="50" />
+    <Property Name="Chucvu" Type="nvarchar" MaxLength="50" />
+    <Property Name="Ngayky" Type="date" />
+    <Property Name="Manv" Type="int" />
+  </EntityType>
+  <EntityType Name="HOPDONGLD">
+    <Key>
+      <PropertyRef Name="Sohd" />
+    </Key>
+    <Property Name="Sohd" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ngaybatdau" Type="datetime" Nullable="false" />
+    <Property Name="Ngayky" Type="datetime" Nullable="false" />
+    <Property Name="Thoihan" Type="int" />
+    <Property Name="Luongcoban" Type="float" />
+    <Property Name="Manv" Type="int" />
+    <Property Name="Create_by" Type="int" />
+    <Property Name="Create_date" Type="datetime" />
+    <Property Name="Update_by" Type="int" />
+    <Property Name="Update_date" Type="datetime" />
+    <Property Name="Delete_by" Type="int" />
+    <Property Name="Delete_date" Type="datetime" />
+    <Property Name="Noidung" Type="nvarchar(max)" />
+    <Property Name="Ngaykt" Type="datetime" />
+  </EntityType>
+  <EntityType Name="KHENTHUONG">
+    <Key>
+      <PropertyRef Name="Makhenthuong" />
+    </Key>
+    <Property Name="Makhenthuong" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Noidung" Type="nvarchar" MaxLength="50" />
+    <Property Name="Ngaykhenthuong" Type="date" />
+    <Property Name="Hinhthuc" Type="nvarchar" MaxLength="50" />
+    <Property Name="Sotien" Type="float" />
+    <Property Name="Ghichu" Type="nvarchar" MaxLength="50" />
+    <Property Name="Nguoiky" Type="nvarchar" MaxLength="50" />
+    <Property Name="Chucvu" Type="nvarchar" MaxLength="50" />
+    <Property Name="Ngayky" Type="date" />
+    <Property Name="Manv" Type="int" />
+  </EntityType>
+  <EntityType Name="KYCONG">
+    <Key>
+      <PropertyRef Name="MAKYCONG" />
+    </Key>
+    <Property Name="MAKYCONG" Type="int" Nullable="false" />
+    <Property Name="THANG" Type="int" />
+    <Property Name="NAM" Type="int" />
+    <Property Name="KHOA" Type="bit" />
+    <Property Name="NGAYTINHCONG" Type="datetime" />
+    <Property Name="NGAYCONGTRONGTHANG" Type="float" />
+    <Property Name="TRANGTHAI" Type="bit" />
+  </EntityType>
+  <EntityType Name="KYCONGCHITIET">
+    <Key>
+      <PropertyRef Name="MAKYCONG" />
+      <PropertyRef Name="MANV" />
+    </Key>
+    <Property Name="MAKYCONG" Type="int" Nullable="false" />
+    <Property Name="MANV" Type="int" Nullable="false" />
+    <Property Name="TENNV" Type="nvarchar" MaxLength="50" />
+    <Property Name="D1" Type="nvarchar" MaxLength="50" />
+    <Property Name="D2" Type="nvarchar" MaxLength="50" />
+    <Property Name="D3" Type="nvarchar" MaxLength="50" />
+    <Property Name="D4" Type="nvarchar" MaxLength="50" />
+    <Property Name="D5" Type="nvarchar" MaxLength="50" />
+    <Property Name="D6" Type="nvarchar" MaxLength="50" />
+    <Property Name="D7" Type="nvarchar" MaxLength="50" />
+    <Property Name="D8" Type="nvarchar" MaxLength="50" />
+    <Property Name="D9" Type="nvarchar" MaxLength="50" />
+    <Property Name="D10" Type="nvarchar" MaxLength="50" />
+    <Property Name="D11" Type="nvarchar" MaxLength="50" />
+    <Property Name="D12" Type="nvarchar" MaxLength="50" />
+    <Property Name="D13" Type="nvarchar" MaxLength="50" />
+    <Property Name="D14" Type="nvarchar" MaxLength="50" />
+    <Property Name="D15" Type="nvarchar" MaxLength="50" />
+    <Property Name="D16" Type="nvarchar" MaxLength="50" />
+    <Property Name="D17" Type="nvarchar" MaxLength="50" />
+    <Property Name="D18" Type="nvarchar" MaxLength="50" />
+    <Property Name="D19" Type="nvarchar" MaxLength="50" />
+    <Property Name="D20" Type="nvarchar" MaxLength="50" />
+    <Property Name="D21" Type="nvarchar" MaxLength="50" />
+    <Property Name="D22" Type="nvarchar" MaxLength="50" />
+    <Property Name="D23" Type="nvarchar" MaxLength="50" />
+    <Property Name="D24" Type="nvarchar" MaxLength="50" />
+    <Property Name="D25" Type="nvarchar" MaxLength="50" />
+    <Property Name="D26" Type="nvarchar" MaxLength="50" />
+    <Property Name="D27" Type="nvarchar" MaxLength="50" />
+    <Property Name="D28" Type="nvarchar" MaxLength="50" />
+    <Property Name="D29" Type="nvarchar" MaxLength="50" />
+    <Property Name="D30" Type="nvarchar" MaxLength="50" />
+    <Property Name="D31" Type="nvarchar" MaxLength="50" />
+    <Property Name="NGAYCONG" Type="float" />
+    <Property Name="NGAYPHEP" Type="float" />
+    <Property Name="CONGNGAYLE" Type="float" />
+    <Property Name="CONGCHUNHAT" Type="float" />
+    <Property Name="NGHIKHONGPHEP" Type="float" />
+    <Property Name="TONGNGAYCONG" Type="float" />
+  </EntityType>
+  <EntityType Name="KYLUAT">
+    <Key>
+      <PropertyRef Name="Makyluat" />
+    </Key>
+    <Property Name="Makyluat" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Tenkyluat" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Ngayxayra" Type="date" Nullable="false" />
+    <Property Name="Ngaykyluat" Type="date" Nullable="false" />
+    <Property Name="Hinhthuc" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Sotien" Type="float" Nullable="false" />
+    <Property Name="Ghichu" Type="nvarchar" MaxLength="50" />
+    <Property Name="Nguoiky" Type="nvarchar" MaxLength="50" />
+    <Property Name="Chucvu" Type="nvarchar" MaxLength="50" />
+    <Property Name="Ngayky" Type="date" />
+    <Property Name="Manv" Type="int" />
+  </EntityType>
+  <EntityType Name="LOAICA">
+    <Key>
+      <PropertyRef Name="IDLC" />
+    </Key>
+    <Property Name="IDLC" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TenLC" Type="nvarchar" MaxLength="50" />
+    <Property Name="Giovao" Type="datetime" />
+    <Property Name="Giora" Type="datetime" />
+    <Property Name="Heso" Type="float" />
+    <Property Name="Ghichu" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="LOAICONG">
+    <Key>
+      <PropertyRef Name="IDLC" />
+    </Key>
+    <Property Name="IDLC" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TenLC" Type="nvarchar" MaxLength="50" />
+    <Property Name="Heso" Type="float" />
+    <Property Name="Ghichu" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="NGACHLUONG">
+    <Key>
+      <PropertyRef Name="Mangach" />
+    </Key>
+    <Property Name="Mangach" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="Tenngach" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Ghichu" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="NGHIPHEP">
+    <Key>
+      <PropertyRef Name="Maphep" />
+    </Key>
+    <Property Name="Maphep" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Ngaynghi" Type="date" Nullable="false" />
+    <Property Name="Lydo" Type="nvarchar" MaxLength="500" Nullable="false" />
+    <Property Name="Manv" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="NHANVIEN">
+    <Key>
+      <PropertyRef Name="Manv" />
+    </Key>
+    <Property Name="Manv" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Tennv" Type="nvarchar" MaxLength="50" />
+    <Property Name="Gioitinh" Type="bit" />
+    <Property Name="Ngaysinh" Type="date" />
+    <Property Name="SDT" Type="char" MaxLength="10" />
+    <Property Name="Email" Type="nvarchar" MaxLength="50" />
+    <Property Name="Diachi" Type="nvarchar" MaxLength="50" />
+    <Property Name="Machucvu" Type="char" MaxLength="10" />
+    <Property Name="Mapb" Type="char" MaxLength="10" />
+    <Property Name="MaTD" Type="int" />
+    <Property Name="Hinhanh" Type="varbinary(max)" />
+    <Property Name="CCCD" Type="char" MaxLength="12" />
+  </EntityType>
+  <EntityType Name="NHANVIEN_LENLUONG">
+    <Key>
+      <PropertyRef Name="SoQD" />
+    </Key>
+    <Property Name="SoQD" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="SoHD" Type="int" />
+    <Property Name="Hesohientai" Type="float" />
+    <Property Name="Hesomoi" Type="float" />
+    <Property Name="Ngaylenluong" Type="date" />
+    <Property Name="Ngayky" Type="date" />
+    <Property Name="Create_by" Type="int" />
+    <Property Name="Create_date" Type="date" />
+    <Property Name="Delete_by" Type="int" />
+    <Property Name="Delete_date" Type="date" />
+    <Property Name="Update_by" Type="int" />
+    <Property Name="Update_date" Type="date" />
+    <Property Name="Manv" Type="int" />
+    <Property Name="Ghichu" Type="nvarchar" MaxLength="500" />
+  </EntityType>
+  <EntityType Name="PHANCA">
+    <Key>
+      <PropertyRef Name="MAPHANCA" />
+    </Key>
+    <Property Name="MAPHANCA" Type="int" Nullable="false" />
+    <Property Name="THANG" Type="int" />
+    <Property Name="NAM" Type="int" />
+    <Property Name="TRANGTHAI" Type="bit" />
+  </EntityType>
+  <EntityType Name="PHANCA_NHANVIEN_CHITIET">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="MAPHANCA" Type="int" />
+    <Property Name="MANV" Type="int" />
+    <Property Name="TENNV" Type="nvarchar" MaxLength="50" />
+    <Property Name="NGAY" Type="datetime" />
+    <Property Name="THU" Type="nvarchar" MaxLength="50" />
+    <Property Name="IDLC" Type="int" />
+    <Property Name="TENLC" Type="nvarchar" MaxLength="50" />
+    <Property Name="KYHIEU" Type="nvarchar" MaxLength="50" />
+    <Property Name="GHICHU" Type="nvarchar" MaxLength="500" />
+    <Property Name="CREATE_BY" Type="int" />
+    <Property Name="CREATE_DAE" Type="datetime" />
+    <Property Name="UPDATE_BY" Type="int" />
+    <Property Name="UPDATE_DATE" Type="datetime" />
+  </EntityType>
+  <EntityType Name="PHONGBAN">
+    <Key>
+      <PropertyRef Name="Mapb" />
+    </Key>
+    <Property Name="Mapb" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="Tenpb" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Soluongnv" Type="int" />
+    <Property Name="SDT" Type="char" MaxLength="10" />
+  </EntityType>
+  <EntityType Name="PHUCAP">
+    <Key>
+      <PropertyRef Name="Maphucap" />
+    </Key>
+    <Property Name="Maphucap" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Tenphucap" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Sotien" Type="float" Nullable="false" />
+    <Property Name="Ghichu" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="SYS_PhanQuyen">
+    <Key>
+      <PropertyRef Name="Manv" />
+      <PropertyRef Name="IDRole" />
+    </Key>
+    <Property Name="Manv" Type="int" Nullable="false" />
+    <Property Name="IDRole" Type="char" MaxLength="10" Nullable="false" />
+  </EntityType>
+  <EntityType Name="SYS_Quyen">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="Rolename" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" MaxLength="255" />
+  </EntityType>
+  <EntityType Name="TANGCA">
+    <Key>
+      <PropertyRef Name="IDTangCa" />
+    </Key>
+    <Property Name="IDTangCa" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Nam" Type="int" />
+    <Property Name="Thang" Type="int" />
+    <Property Name="Ngay" Type="int" />
+    <Property Name="Ngaydk" Type="date" />
+    <Property Name="Sogio" Type="float" />
+    <Property Name="Sotien" Type="float" />
+    <Property Name="Manv" Type="int" />
+    <Property Name="IDLTC" Type="int" />
+    <Property Name="Ghichu" Type="nvarchar" MaxLength="255" />
+    <Property Name="Create_by" Type="int" />
+    <Property Name="Create_date" Type="datetime" />
+    <Property Name="Delete_by" Type="int" />
+    <Property Name="Delete_date" Type="datetime" />
+    <Property Name="Update_by" Type="int" />
+    <Property Name="Update_date" Type="datetime" />
+  </EntityType>
+  <EntityType Name="THAYDOIBACLUONG">
+    <Key>
+      <PropertyRef Name="Manv" />
+    </Key>
+    <Property Name="Ngayky" Type="date" />
+    <Property Name="Chucvu" Type="nvarchar" MaxLength="50" />
+    <Property Name="Nguoiky" Type="nvarchar" MaxLength="50" />
+    <Property Name="Mabac" Type="int" Nullable="false" />
+    <Property Name="Manv" Type="int" Nullable="false" />
+    <Property Name="Mangach" Type="char" MaxLength="10" Nullable="false" />
+  </EntityType>
+  <EntityType Name="TRINHDO">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Hocham" Type="nchar" MaxLength="10" />
+  </EntityType>
+  <EntityType Name="UNGLUONG">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Nam" Type="int" />
+    <Property Name="Thang" Type="int" />
+    <Property Name="Ngay" Type="int" />
+    <Property Name="Ngayung" Type="date" />
+    <Property Name="Sotien" Type="float" />
+    <Property Name="Lydo" Type="nvarchar" MaxLength="255" />
+    <Property Name="Manv" Type="int" />
+    <Property Name="Create_by" Type="int" />
+    <Property Name="Create_date" Type="datetime" />
+    <Property Name="Delete_by" Type="int" />
+    <Property Name="Delete_date" Type="datetime" />
+    <Property Name="Update_by" Type="int" />
+    <Property Name="Update_date" Type="datetime" />
+  </EntityType>
+  <Association Name="FK_BACLUONG_NGACHLUONG">
+    <End Role="NGACHLUONG" Type="Self.NGACHLUONG" Multiplicity="1" />
+    <End Role="BACLUONG" Type="Self.BACLUONG" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NGACHLUONG">
+        <PropertyRef Name="Mangach" />
+      </Principal>
+      <Dependent Role="BACLUONG">
+        <PropertyRef Name="Mangach" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_BAOHIEM_NHANVIEN">
+    <End Role="NHANVIEN" Type="Self.NHANVIEN" Multiplicity="0..1" />
+    <End Role="BAOHIEM" Type="Self.BAOHIEM" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NHANVIEN">
+        <PropertyRef Name="Manv" />
+      </Principal>
+      <Dependent Role="BAOHIEM">
+        <PropertyRef Name="Manv" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CHITIETPHUCAP_NHANVIEN1">
+    <End Role="NHANVIEN" Type="Self.NHANVIEN" Multiplicity="1" />
+    <End Role="CHITIETPHUCAP" Type="Self.CHITIETPHUCAP" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NHANVIEN">
+        <PropertyRef Name="Manv" />
+      </Principal>
+      <Dependent Role="CHITIETPHUCAP">
+        <PropertyRef Name="Manv" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CHITIETPHUCAP_PHUCAP">
+    <End Role="PHUCAP" Type="Self.PHUCAP" Multiplicity="1" />
+    <End Role="CHITIETPHUCAP" Type="Self.CHITIETPHUCAP" Multiplicity="0..1" />
+    <ReferentialConstraint>
+      <Principal Role="PHUCAP">
+        <PropertyRef Name="Maphucap" />
+      </Principal>
+      <Dependent Role="CHITIETPHUCAP">
+        <PropertyRef Name="Maphucap" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CONGTAC_NHANVIEN">
+    <End Role="NHANVIEN" Type="Self.NHANVIEN" Multiplicity="0..1" />
+    <End Role="CONGTAC" Type="Self.CONGTAC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NHANVIEN">
+        <PropertyRef Name="Manv" />
+      </Principal>
+      <Dependent Role="CONGTAC">
+        <PropertyRef Name="Manv" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_HOPDONGLD_NHANVIEN">
+    <End Role="NHANVIEN" Type="Self.NHANVIEN" Multiplicity="0..1" />
+    <End Role="HOPDONGLD" Type="Self.HOPDONGLD" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NHANVIEN">
+        <PropertyRef Name="Manv" />
+      </Principal>
+      <Dependent Role="HOPDONGLD">
+        <PropertyRef Name="Manv" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_KHENTHUONG_NHANVIEN">
+    <End Role="NHANVIEN" Type="Self.NHANVIEN" Multiplicity="0..1" />
+    <End Role="KHENTHUONG" Type="Self.KHENTHUONG" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NHANVIEN">
+        <PropertyRef Name="Manv" />
+      </Principal>
+      <Dependent Role="KHENTHUONG">
+        <PropertyRef Name="Manv" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_KYLUAT_NHANVIEN">
+    <End Role="NHANVIEN" Type="Self.NHANVIEN" Multiplicity="0..1" />
+    <End Role="KYLUAT" Type="Self.KYLUAT" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NHANVIEN">
+        <PropertyRef Name="Manv" />
+      </Principal>
+      <Dependent Role="KYLUAT">
+        <PropertyRef Name="Manv" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_NGHIPHEP_NHANVIEN">
+    <End Role="NHANVIEN" Type="Self.NHANVIEN" Multiplicity="1" />
+    <End Role="NGHIPHEP" Type="Self.NGHIPHEP" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NHANVIEN">
+        <PropertyRef Name="Manv" />
+      </Principal>
+      <Dependent Role="NGHIPHEP">
+        <PropertyRef Name="Manv" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_NHANVIEN_CHUCVU">
+    <End Role="CHUCVU" Type="Self.CHUCVU" Multiplicity="0..1" />
+    <End Role="NHANVIEN" Type="Self.NHANVIEN" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CHUCVU">
+        <PropertyRef Name="Machucvu" />
+      </Principal>
+      <Dependent Role="NHANVIEN">
+        <PropertyRef Name="Machucvu" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_NHANVIEN_PHONGBAN">
+    <End Role="PHONGBAN" Type="Self.PHONGBAN" Multiplicity="0..1" />
+    <End Role="NHANVIEN" Type="Self.NHANVIEN" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PHONGBAN">
+        <PropertyRef Name="Mapb" />
+      </Principal>
+      <Dependent Role="NHANVIEN">
+        <PropertyRef Name="Mapb" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_NHANVIEN_TRINHDO">
+    <End Role="TRINHDO" Type="Self.TRINHDO" Multiplicity="0..1" />
+    <End Role="NHANVIEN" Type="Self.NHANVIEN" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TRINHDO">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="NHANVIEN">
+        <PropertyRef Name="MaTD" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SYS_PhanQuyen_NHANVIEN">
+    <End Role="NHANVIEN" Type="Self.NHANVIEN" Multiplicity="1" />
+    <End Role="SYS_PhanQuyen" Type="Self.SYS_PhanQuyen" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NHANVIEN">
+        <PropertyRef Name="Manv" />
+      </Principal>
+      <Dependent Role="SYS_PhanQuyen">
+        <PropertyRef Name="Manv" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SYS_PhanQuyen_SYS_Quyen">
+    <End Role="SYS_Quyen" Type="Self.SYS_Quyen" Multiplicity="1" />
+    <End Role="SYS_PhanQuyen" Type="Self.SYS_PhanQuyen" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SYS_Quyen">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="SYS_PhanQuyen">
+        <PropertyRef Name="IDRole" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_THAYDOIBACLUONG_BACLUONG">
+    <End Role="BACLUONG" Type="Self.BACLUONG" Multiplicity="1" />
+    <End Role="THAYDOIBACLUONG" Type="Self.THAYDOIBACLUONG" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="BACLUONG">
+        <PropertyRef Name="Mabac" />
+      </Principal>
+      <Dependent Role="THAYDOIBACLUONG">
+        <PropertyRef Name="Mabac" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_THAYDOIBACLUONG_NHANVIEN">
+    <End Role="NHANVIEN" Type="Self.NHANVIEN" Multiplicity="1" />
+    <End Role="THAYDOIBACLUONG" Type="Self.THAYDOIBACLUONG" Multiplicity="0..1" />
+    <ReferentialConstraint>
+      <Principal Role="NHANVIEN">
+        <PropertyRef Name="Manv" />
+      </Principal>
+      <Dependent Role="THAYDOIBACLUONG">
+        <PropertyRef Name="Manv" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="QLChamCongModelStoreContainer">
+    <EntitySet Name="BACLUONG" EntityType="Self.BACLUONG" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="BANGCONG" EntityType="Self.BANGCONG" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="BANGCONG_NHANVIEN_CHITIET" EntityType="Self.BANGCONG_NHANVIEN_CHITIET" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="BAOHIEM" EntityType="Self.BAOHIEM" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CHECKIN" EntityType="Self.CHECKIN" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CHECKOUT" EntityType="Self.CHECKOUT" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CHITIETPHANCA" EntityType="Self.CHITIETPHANCA" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CHITIETPHUCAP" EntityType="Self.CHITIETPHUCAP" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CHUCVU" EntityType="Self.CHUCVU" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CONFIG" EntityType="Self.CONFIG" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CONGTAC" EntityType="Self.CONGTAC" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="HOPDONGLD" EntityType="Self.HOPDONGLD" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="KHENTHUONG" EntityType="Self.KHENTHUONG" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="KYCONG" EntityType="Self.KYCONG" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="KYCONGCHITIET" EntityType="Self.KYCONGCHITIET" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="KYLUAT" EntityType="Self.KYLUAT" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="LOAICA" EntityType="Self.LOAICA" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="LOAICONG" EntityType="Self.LOAICONG" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="NGACHLUONG" EntityType="Self.NGACHLUONG" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="NGHIPHEP" EntityType="Self.NGHIPHEP" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="NHANVIEN" EntityType="Self.NHANVIEN" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="NHANVIEN_LENLUONG" EntityType="Self.NHANVIEN_LENLUONG" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PHANCA" EntityType="Self.PHANCA" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PHANCA_NHANVIEN_CHITIET" EntityType="Self.PHANCA_NHANVIEN_CHITIET" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PHONGBAN" EntityType="Self.PHONGBAN" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PHUCAP" EntityType="Self.PHUCAP" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="SYS_PhanQuyen" EntityType="Self.SYS_PhanQuyen" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="SYS_Quyen" EntityType="Self.SYS_Quyen" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TANGCA" EntityType="Self.TANGCA" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="THAYDOIBACLUONG" EntityType="Self.THAYDOIBACLUONG" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TRINHDO" EntityType="Self.TRINHDO" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="UNGLUONG" EntityType="Self.UNGLUONG" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_BACLUONG_NGACHLUONG" Association="Self.FK_BACLUONG_NGACHLUONG">
+      <End Role="NGACHLUONG" EntitySet="NGACHLUONG" />
+      <End Role="BACLUONG" EntitySet="BACLUONG" />
+    </AssociationSet>
+    <AssociationSet Name="FK_BAOHIEM_NHANVIEN" Association="Self.FK_BAOHIEM_NHANVIEN">
+      <End Role="NHANVIEN" EntitySet="NHANVIEN" />
+      <End Role="BAOHIEM" EntitySet="BAOHIEM" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CHITIETPHUCAP_NHANVIEN1" Association="Self.FK_CHITIETPHUCAP_NHANVIEN1">
+      <End Role="NHANVIEN" EntitySet="NHANVIEN" />
+      <End Role="CHITIETPHUCAP" EntitySet="CHITIETPHUCAP" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CHITIETPHUCAP_PHUCAP" Association="Self.FK_CHITIETPHUCAP_PHUCAP">
+      <End Role="PHUCAP" EntitySet="PHUCAP" />
+      <End Role="CHITIETPHUCAP" EntitySet="CHITIETPHUCAP" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CONGTAC_NHANVIEN" Association="Self.FK_CONGTAC_NHANVIEN">
+      <End Role="NHANVIEN" EntitySet="NHANVIEN" />
+      <End Role="CONGTAC" EntitySet="CONGTAC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_HOPDONGLD_NHANVIEN" Association="Self.FK_HOPDONGLD_NHANVIEN">
+      <End Role="NHANVIEN" EntitySet="NHANVIEN" />
+      <End Role="HOPDONGLD" EntitySet="HOPDONGLD" />
+    </AssociationSet>
+    <AssociationSet Name="FK_KHENTHUONG_NHANVIEN" Association="Self.FK_KHENTHUONG_NHANVIEN">
+      <End Role="NHANVIEN" EntitySet="NHANVIEN" />
+      <End Role="KHENTHUONG" EntitySet="KHENTHUONG" />
+    </AssociationSet>
+    <AssociationSet Name="FK_KYLUAT_NHANVIEN" Association="Self.FK_KYLUAT_NHANVIEN">
+      <End Role="NHANVIEN" EntitySet="NHANVIEN" />
+      <End Role="KYLUAT" EntitySet="KYLUAT" />
+    </AssociationSet>
+    <AssociationSet Name="FK_NGHIPHEP_NHANVIEN" Association="Self.FK_NGHIPHEP_NHANVIEN">
+      <End Role="NHANVIEN" EntitySet="NHANVIEN" />
+      <End Role="NGHIPHEP" EntitySet="NGHIPHEP" />
+    </AssociationSet>
+    <AssociationSet Name="FK_NHANVIEN_CHUCVU" Association="Self.FK_NHANVIEN_CHUCVU">
+      <End Role="CHUCVU" EntitySet="CHUCVU" />
+      <End Role="NHANVIEN" EntitySet="NHANVIEN" />
+    </AssociationSet>
+    <AssociationSet Name="FK_NHANVIEN_PHONGBAN" Association="Self.FK_NHANVIEN_PHONGBAN">
+      <End Role="PHONGBAN" EntitySet="PHONGBAN" />
+      <End Role="NHANVIEN" EntitySet="NHANVIEN" />
+    </AssociationSet>
+    <AssociationSet Name="FK_NHANVIEN_TRINHDO" Association="Self.FK_NHANVIEN_TRINHDO">
+      <End Role="TRINHDO" EntitySet="TRINHDO" />
+      <End Role="NHANVIEN" EntitySet="NHANVIEN" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SYS_PhanQuyen_NHANVIEN" Association="Self.FK_SYS_PhanQuyen_NHANVIEN">
+      <End Role="NHANVIEN" EntitySet="NHANVIEN" />
+      <End Role="SYS_PhanQuyen" EntitySet="SYS_PhanQuyen" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SYS_PhanQuyen_SYS_Quyen" Association="Self.FK_SYS_PhanQuyen_SYS_Quyen">
+      <End Role="SYS_Quyen" EntitySet="SYS_Quyen" />
+      <End Role="SYS_PhanQuyen" EntitySet="SYS_PhanQuyen" />
+    </AssociationSet>
+    <AssociationSet Name="FK_THAYDOIBACLUONG_BACLUONG" Association="Self.FK_THAYDOIBACLUONG_BACLUONG">
+      <End Role="BACLUONG" EntitySet="BACLUONG" />
+      <End Role="THAYDOIBACLUONG" EntitySet="THAYDOIBACLUONG" />
+    </AssociationSet>
+    <AssociationSet Name="FK_THAYDOIBACLUONG_NHANVIEN" Association="Self.FK_THAYDOIBACLUONG_NHANVIEN">
+      <End Role="NHANVIEN" EntitySet="NHANVIEN" />
+      <End Role="THAYDOIBACLUONG" EntitySet="THAYDOIBACLUONG" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>
